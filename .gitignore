@@ -1,16 +1,105 @@
-# Python Cache
+# Python cache
 **/__pycache__/
-*.py[cod]
-phase1/__pycache__/
-.vscode/
+**/*.py[cod]
+**/*$py.class
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.ipynb_checkpoints/
+**/.coverage*
+**/htmlcov/
+**/venv/
+**/.venv/
 
+# Plot folders in all phases
+**/plots/
+**/Plots/
+**/plot/
+**/Plot/
+/Phase_2/plots/
+/Phase_5_ML/plots/
 
-heart.csv
-Data.xlsx
+# Generated reports and output folders
+**/reports/
+**/results/
+**/outputs/
+**/output/
+**/session_data/
+**/uploads/
 
-*.csv
-*.xlsx
-*.json
+# Data and saved model files
+**/*.csv
+**/*.xlsx
+**/*.json
+**/*.pkl
+**/*.pickle
+**/*.joblib
 
+# Documents and presentations
+**/*.pdf
+**/*.ppt
+**/*.pptx
+**/*.odp
+**/*.doc
+**/*.docx
 
-.ipynb_checkpoints/
+# HTML
+**/*.html
+**/*.htm
+
+# Images
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.gif
+**/*.webp
+**/*.bmp
+**/*.tif
+**/*.tiff
+**/*.ico
+**/*.svg
+**/*.heic
+**/*.raw
+
+# Video
+**/*.mp4
+**/*.mov
+**/*.avi
+**/*.mkv
+**/*.webm
+**/*.wmv
+**/*.flv
+**/*.mpeg
+**/*.mpg
+**/*.m4v
+**/*.3gp
+
+# Audio
+**/*.mp3
+**/*.wav
+**/*.aac
+**/*.flac
+**/*.ogg
+**/*.m4a
+**/*.wma
+
+# Logs and temporary files
+**/*.log
+**/*.tmp
+**/*.temp
+**/.cache/
+**/tmp/
+**/temp/
+
+# Dependencies and build output
+**/node_modules/
+**/dist/
+**/build/
+**/out/
+
+# Editor and operating system files
+**/.vscode/
+**/.idea/
+**/.DS_Store
+**/Thumbs.db
+**/Desktop.ini
