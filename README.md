@@ -1,23 +1,32 @@
 <div align="center">
 
-# 🧠 Explainable AI Model Debugger
-### DEPI Graduation Project — Round 4
+# 🌟 Bright AI
+### *An Intelligent End-to-End Data Analysis & Machine Learning Platform*
+
+> **DEPI Graduation Project -- Round 4 (July 2026)**
+
 
 ![Python](https://img.shields.io/badge/Python-3.12+-blue?style=flat-square&logo=python)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green?style=flat-square&logo=pandas)
-![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Viz-purple?style=flat-square&logo=plotly)
-![Flask](https://img.shields.io/badge/Flask-Web%20App-black?style=flat-square&logo=flask)
-![Status](https://img.shields.io/badge/Status-Phase%206%20In%20Progress-brightgreen?style=flat-square)
+![Flask](https://img.shields.io/badge/Flask-Web%20Application-black?style=flat-square&logo=flask)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn)
+![NLP](https://img.shields.io/badge/NLP-Processing-success?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-Chatbot-purple?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Project%20Completed-brightgreen?style=flat-square)
 
 </div>
 
 ---
 
-## 🚀 Project Vision
+## 🚀 Overview
 
-A full-scale **Explainable AI & Model Debugging Platform** that transforms machine learning systems from black-box models into **transparent, interpretable, and debuggable** AI systems.
+Bright AI is an intelligent all-in-one platform that automates the
+complete data analysis workflow, enabling users to transform raw
+datasets into reliable insights with minimal effort and no coding
+experience.
 
-The platform is built incrementally across multiple phases — each adding a new intelligence layer on top of the last.
+From uploading a dataset to preprocessing, visualization, machine
+learning, NLP analysis, and a context-aware RAG chatbot, Bright AI
+provides a complete AI-powered analytics experience.
 
 ---
 
@@ -26,11 +35,10 @@ The platform is built incrementally across multiple phases — each adding a new
 | Phase | Title | Status |
 |-------|-------|--------|
 | **Phase 1** | Data Intelligence Layer (EDA Pipeline) | ✅ Complete |
-| **Phase 2** | Advanced Visualization Engine + Automatic EDA Dashboard | ✅ Complete (actively extended — see [Recent Updates](#-recent-updates)) |
+| **Phase 2** | Advanced Visualization Engine + Automatic EDA Dashboard | ✅ Complete  |
 | **Phase 3** | NLP Analysis (Text Preprocessing, Vectorization, Visualization) | ✅ Complete |
-| **Phase 4** | *(reserved / merged into Phase 6 RAG work)* | — |
-| **Phase 5** | Machine Learning Pipeline (Training, Evaluation, Prediction) | ✅ Complete |
-| **Phase 6** | RAG Chatbot — "BRight AI" data assistant | 🔄 In Progress |
+| **Phase 4** | Machine Learning Pipeline (Training, Evaluation, Prediction) | ✅ Complete |
+| **Phase 6** | RAG Chatbot — "BRight AI" data assistant | ✅ Complete |
 
 ---
 
@@ -303,13 +311,67 @@ Both download actions fetch first and show a small toast message (e.g. *"No trai
 | Reporting | Jinja2 Templates, HTML Reports |
 
 ---
+### 📺 Project Demo
+> Watch the complete walkthrough of Bright AI, including data preprocessing, visualization, machine learning, NLP, and the RAG chatbot.
 
+🔗 **Demo Video:** [https://your-demo-link.com](https://drive.google.com/file/d/1y9KSdwg1U-x3Szv-Z2I7S1YCXleHHa9w/view?usp=sharing)
+
+## 🚧 Future Work
+
+### Machine Learning
+
+-   Support unsupervised learning (K-Means, DBSCAN, Hierarchical
+    Clustering)
+-   Introduce a **No Target** mode for unlabeled datasets.
+-   Integrate AutoML preprocessing pipelines.
+-   Automatic feature engineering from dates and other structured
+    fields.
+-   Intelligent derived feature generation.
+-   Automatic feature selection.
+-   Automatic imbalanced-data handling using SMOTE, ADASYN,
+    undersampling, and class weighting.
+
+### NLP
+
+-   End-to-end NLP model training.
+-   Sentiment Analysis
+-   Text Classification
+-   Spam Detection
+-   Custom NLP models
+
+### AI Agent
+
+Enable the chatbot to execute platform actions using natural language,
+including: - Clean the dataset - Train a model - Generate
+visualizations - Run sentiment analysis
+
+### Explainable AI
+
+-   SHAP
+-   LIME
+-   Model interpretability dashboard
+
+### Cloud & MLOps
+
+-   REST API deployment
+-   Model versioning
+-   Performance monitoring
+-   Automated retraining
+
+## 🌍 Long-Term Vision
+
+Transform Bright AI into a fully automated AI platform capable of
+managing the complete machine learning lifecycle---from raw data
+ingestion and intelligent preprocessing to deployment, monitoring,
+continuous improvement, and AI-assisted decision making.
+
+---
 ## 👥 Project Team
 
 | Name |
 |------|
-| Mostafa Fathalla |
 | Mostafa Gamal Fouda |
+| Mostafa Fathalla |
 | Mariam Gaber |
 | Tasneem Radwan |
 | Samuel Adel |

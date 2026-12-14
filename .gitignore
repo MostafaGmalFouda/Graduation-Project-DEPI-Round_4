@@ -43,6 +43,7 @@
 **/*.doc
 **/*.docx
 
+<<<<<<< HEAD
 # HTML
 **/*.html
 **/*.htm
@@ -103,3 +104,7 @@
 **/.DS_Store
 **/Thumbs.db
 **/Desktop.ini
+=======
+.ipynb_checkpoints/
+.env
+>>>>>>> 803120a6dee053b966a4d1b69a86072d9632d59d
